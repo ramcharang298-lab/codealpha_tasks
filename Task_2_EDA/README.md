@@ -1,4 +1,4 @@
-# TELCO-CHURN-EDA
+# Telco-Churn-Eda
 
 ## Project Overview
 
