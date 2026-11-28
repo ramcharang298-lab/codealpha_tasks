@@ -1,4 +1,4 @@
-# Telco Customer Churn Analysis Dashboard
+# Telco-Churn-Powerbi-Dashboard
 
 ## Project Overview
 This project is an interactive Power BI dashboard developed to analyze customer churn in a telecommunications company.
